@@ -1,0 +1,220 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+/* ===== VARIABLES MODO CLARO ===== */
+:root {
+  --bg: #f6f8fc;
+  --surface: #ffffff;
+
+  --text: #0b1220;
+  --muted: #475569;
+
+  --primary: #2563eb;
+  --secondary: #7c3aed;
+
+  --border: rgba(0, 0, 0, 0.08);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== BASE ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text); /* 🔥 CLAVE: evita texto blanco */
+}
+
+/* ===== TIPOGRAFÍA GLOBAL ===== */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text);
+}
+
+p, span, small, td, th {
+  color: var(--text);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ===== HERO ===== */
+.hero-talentos {
+  padding: 40px;
+  background: linear-gradient(180deg, #ffffff, #f1f5ff);
+}
+
+/* ===== NAV ===== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.brand-mark {
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--primary);
+}
+
+.brand-mark span {
+  color: var(--text);
+}
+
+.topbar a {
+  margin-left: 15px;
+  color: var(--muted);
+}
+
+.topbar a:hover {
+  color: var(--primary);
+}
+
+/* ===== BOTONES ===== */
+.btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  display: inline-block;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  border: none;
+}
+
+.btn-secondary {
+  background: white;
+}
+
+/* ===== SECCIONES ===== */
+section {
+  padding: 40px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+/* ===== PODIO ===== */
+.podio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.podio-card {
+  background: var(--surface);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 15px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.podio-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ===== CATEGORÍAS ===== */
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.category-tabs button {
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.category-tabs button:hover {
+  background: #eef2ff;
+  border-color: var(--primary);
+}
+
+/* ===== CARDS ===== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.participant-card {
+  background: var(--surface);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  padding: 12px;
+  text-align: center;
+}
+
+.participant-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ===== TEXTO CARDS ===== */
+.participant-card h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  color: var(--text);
+}
+
+.participant-card p {
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+/* ===== HERO BOTONES ===== */
+.hero-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+/* ===== HOVER SUAVE ===== */
+.podio-card,
+.participant-card,
+.btn,
+.category-tabs button {
+  transition: 0.2s ease;
+}
+
+.podio-card:hover,
+.participant-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .topbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  .hero-talentos {
+    padding: 20px;
+  }
+}
